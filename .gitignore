@@ -1,0 +1,151 @@
+# =============================================================================
+# Local AI Meeting Assistant
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Secrets / local config
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+config.local.json
+*.local.json
+
+# Keep examples/templates
+!config.example.json
+
+# -----------------------------------------------------------------------------
+# Python
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging / build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Test / type / lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# -----------------------------------------------------------------------------
+# Meeting recordings and generated artefacts
+# -----------------------------------------------------------------------------
+recordings/
+input/
+output/
+daily-digests/
+processed/
+transcripts/
+
+# Audio/video files, wherever they accidentally land
+*.mkv
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# Generated transcript/summary artefacts
+segments.json
+metadata.json
+transcript.txt
+summary.md
+
+# -----------------------------------------------------------------------------
+# Qdrant / local databases / vector stores
+# -----------------------------------------------------------------------------
+qdrant_storage/
+storage/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# -----------------------------------------------------------------------------
+# Model/cache artefacts
+# -----------------------------------------------------------------------------
+.cache/
+models/
+model-cache/
+huggingface/
+.huggingface/
+
+# Optional: only enable this if you ever move HF cache into the repo
+# hf_cache/
+
+# -----------------------------------------------------------------------------
+# Logs
+# -----------------------------------------------------------------------------
+logs/
+*.log
+
+# -----------------------------------------------------------------------------
+# Docker / compose local overrides
+# -----------------------------------------------------------------------------
+docker-compose.override.yml
+compose.override.yml
+
+# -----------------------------------------------------------------------------
+# Windows
+# -----------------------------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -----------------------------------------------------------------------------
+# macOS, just in case
+# -----------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# -----------------------------------------------------------------------------
+# VS Code
+# -----------------------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# -----------------------------------------------------------------------------
+# JetBrains
+# -----------------------------------------------------------------------------
+.idea/
+
+# -----------------------------------------------------------------------------
+# OBS / temporary files
+# -----------------------------------------------------------------------------
+*.tmp
+*.temp
+*.part
+*.crdownload
